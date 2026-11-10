@@ -12,12 +12,12 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Antikrist – Rued Langgaard | 3 | 16.05.27 bis 27.05.27 | im Kalender | `Antikrist @ Deutsche Oper` |
 | Carmen – Georges Bizet | 3 | 04.03.27 bis 12.03.27 | im Kalender | `Carmen @ Deutsche Oper` |
 | Così fan tutte – Wolfgang Amadeus Mozart | 6 | 28.02.27 bis 15.03.27 | im Kalender | `Così fan tutte @ Deutsche Oper` |
-| Der fliegende Holländer – Richard Wagner | 4 | 08.11.26 bis 20.02.27 | im Kalender | `Der fliegende Holländer @ Deutsche Oper` |
+| Der fliegende Holländer – Richard Wagner | 3 | 15.11.26 bis 20.02.27 | im Kalender | `Der fliegende Holländer @ Deutsche Oper` |
 | Die Entführung aus dem Serail – Wolfgang Amadeus Mozart | 4 | 03.12.26 bis 18.12.26 | im Kalender | `Die Entführung aus dem Serail @ Deutsche Oper` |
 | Die Zauberflöte – Wolfgang Amadeus Mozart | 6 | 16.11.26 bis 15.01.27 | ausgeblendet (gesehen) | `Die Zauberflöte @ Deutsche Oper` |
 | Don Carlo – Giuseppe Verdi | 5 | 29.05.27 bis 17.06.27 | im Kalender | `Don Carlo @ Deutsche Oper` |
 | Don Giovanni – Wolfgang Amadeus Mozart | 4 | 14.03.27 bis 28.03.27 | im Kalender | `Don Giovanni @ Deutsche Oper` |
-| Elektra – Richard Strauss | 3 | 06.11.26 bis 17.11.26 | im Kalender | `Elektra @ Deutsche Oper` |
+| Elektra – Richard Strauss | 2 | 14.11.26 bis 17.11.26 | im Kalender | `Elektra @ Deutsche Oper` |
 | Good Vibes Only – Bára Gísladóttir | 5 | 22.01.27 bis 12.02.27 | im Kalender | `Good Vibes Only @ Deutsche Oper` |
 | Hamed & Sherifa – Zad Moultaka | 4 | 10.05.27 bis 13.05.27 | im Kalender | `Hamed & Sherifa @ Deutsche Oper` |
 | Hänsel und Gretel – Engelbert Humperdinck | 2 | 27.12.26 bis 03.01.27 | ausgeblendet (gesehen) | `Hänsel und Gretel @ Deutsche Oper` |
@@ -31,7 +31,7 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Nabucco – Giuseppe Verdi | 5 | 24.04.27 bis 14.05.27 | im Kalender | `Nabucco @ Deutsche Oper` |
 | Nixon in China – John Adams | 4 | 10.01.27 bis 30.01.27 | im Kalender | `Nixon in China @ Deutsche Oper` |
 | Otello – Giuseppe Verdi | 5 | 16.04.27 bis 02.05.27 | im Kalender | `Otello @ Deutsche Oper` |
-| Pique Dame – Pjotr Tschajkowski | 2 | 07.11.26 bis 13.11.26 | im Kalender | `Pique Dame @ Deutsche Oper` |
+| Pique Dame – Pjotr Tschajkowski | 1 | 13.11.26 | im Kalender | `Pique Dame @ Deutsche Oper` |
 | Rigoletto – Giuseppe Verdi | 4 | 29.01.27 bis 19.02.27 | ausgeblendet (gesehen) | `Rigoletto @ Deutsche Oper` |
 | Salome – Richard Strauss | 3 | 17.04.27 bis 04.05.27 | im Kalender | `Salome @ Deutsche Oper` |
 | Tosca – Giacomo Puccini | 6 | 01.04.27 bis 03.07.27 | im Kalender | `Tosca @ Deutsche Oper` |
@@ -52,7 +52,7 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Jewgeni Onegin – Pjotr Tschaikowski | 6 | 14.11.26 bis 25.12.26 | im Kalender | `Jewgeni Onegin @ Komische Oper` |
 | Król Roger – Karol Szymanowski | 7 | 30.01.27 bis 29.03.27 | im Kalender | `Król Roger @ Komische Oper` |
 | Madama Butterfly – Giacomo Puccini | 9 | 21.11.26 bis 15.01.27 | im Kalender | `Madama Butterfly @ Komische Oper` |
-| Orpheus in der Unterwelt – Jacques Offenbach | 8 | 07.11.26 bis 31.12.26 | im Kalender | `Orpheus in der Unterwelt @ Komische Oper` |
+| Orpheus in der Unterwelt – Jacques Offenbach | 7 | 13.11.26 bis 31.12.26 | im Kalender | `Orpheus in der Unterwelt @ Komische Oper` |
 | Pferd frisst Hut – Herbert Grönemeyer | 7 | 27.02.27 bis 19.03.27 | im Kalender | `Pferd frisst Hut @ Komische Oper` |
 | Porgy and Bess – George Gershwin | 21 | 09.05.27 bis 05.06.27 | im Kalender | `Porgy and Bess @ Komische Oper` |
 | Semele – Georg Friedrich Händel | 7 | 20.03.27 bis 30.04.27 | im Kalender | `Semele @ Komische Oper` |
@@ -68,7 +68,6 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Fearful Symmetries – George Balanchine & Christian Spuck | 11 | 12.02.27 bis 15.04.27 | im Kalender | `Fearful Symmetries @ Staatsballett` |
 | Nurejew – Yuri Possokhov & Kirill Serebrennikov | 8 | 23.04.27 bis 17.05.27 | im Kalender | `Nurejew @ Staatsballett` |
 | William Forsythe II – William Forsythe | 12 | 19.03.27 bis 27.06.27 | im Kalender | `William Forsythe II @ Staatsballett` |
-| Wunderkammer – Marcos Morau | 2 | 06.11.26 bis 08.11.26 | ausgeblendet (gesehen) | `Wunderkammer @ Staatsballett` |
 
 ## Staatsoper Unter den Linden
 
@@ -83,7 +82,7 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Königskinder – Engelbert Humperdinck | 5 | 01.05.27 bis 20.05.27 | im Kalender | `Königskinder @ Staatsoper` |
 | L’incoronazione di Poppea – Claudio Monteverdi | 4 | 20.11.26 bis 26.11.26 | im Kalender | `L’incoronazione di Poppea @ Staatsoper` |
 | La Bohème – Giacomo Puccini | 10 | 04.12.26 bis 02.01.27 | im Kalender | `La Bohème @ Staatsoper` |
-| La Calisto – Francesco Cavalli | 5 | 08.11.26 bis 21.11.26 | im Kalender | `La Calisto @ Staatsoper` |
+| La Calisto – Francesco Cavalli | 4 | 13.11.26 bis 21.11.26 | im Kalender | `La Calisto @ Staatsoper` |
 | La forza del destino – Giuseppe Verdi | 5 | 22.05.27 bis 06.06.27 | im Kalender | `La forza del destino @ Staatsoper` |
 | La traviata – Giuseppe Verdi | 11 | 07.01.27 bis 13.03.27 | im Kalender | `La traviata @ Staatsoper` |
 | La Vestale – Gaspare Spontini | 3 | 30.04.27 bis 08.05.27 | im Kalender | `La Vestale @ Staatsoper` |
@@ -99,4 +98,4 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Tosca – Giacomo Puccini | 8 | 28.11.26 bis 05.02.27 | im Kalender | `Tosca @ Staatsoper` |
 | Tristan und Isolde – Richard Wagner | 3 | 20.02.27 bis 28.02.27 | im Kalender | `Tristan und Isolde @ Staatsoper` |
 
-Stand: 2026-11-06 03:21 Uhr (Berliner Zeit)
+Stand: 2026-11-10 15:28 Uhr (Berliner Zeit)

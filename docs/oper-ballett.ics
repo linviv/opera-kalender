@@ -904,6 +904,21 @@ URL:https://deutscheoperberlin.de/de_DE/production/elektra.1385724?event_da
 CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
+UID:sbb-848@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261106T200000
+DTEND;TZID=Europe/Berlin:20261106T223000
+SUMMARY:Wunderkammer – Marcos Morau
+LOCATION:Staatsballett Berlin @ Schillertheater\, Bismarckstraße 110\, 106
+ 25 Berlin
+DESCRIPTION:Staatsballett Berlin (Ballett)\nInfos und Karten: https://www.s
+ taatsballett-berlin.de/spielplan/stueck-detail/stid/wunderkammer/299.html#
+ a_848
+URL:https://www.staatsballett-berlin.de/spielplan/stueck-detail/stid/wunder
+ kammer/299.html#a_848
+CATEGORIES:Ballett
+END:VEVENT
+BEGIN:VEVENT
 UID:dob-17916553@opera-kalender
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Berlin:20261107T190000
@@ -944,6 +959,21 @@ DESCRIPTION:Deutsche Oper Berlin (Oper)\nInfos und Karten: https://deutsche
 URL:https://deutscheoperberlin.de/de_DE/production/der-fliegende-hollaender
  .1385827?event_date=17919035
 CATEGORIES:Oper
+END:VEVENT
+BEGIN:VEVENT
+UID:sbb-849@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261108T180000
+DTEND;TZID=Europe/Berlin:20261108T203000
+SUMMARY:Wunderkammer – Marcos Morau
+LOCATION:Staatsballett Berlin @ Schillertheater\, Bismarckstraße 110\, 106
+ 25 Berlin
+DESCRIPTION:Staatsballett Berlin (Ballett)\nInfos und Karten: https://www.s
+ taatsballett-berlin.de/spielplan/stueck-detail/stid/wunderkammer/299.html#
+ a_849
+URL:https://www.staatsballett-berlin.de/spielplan/stueck-detail/stid/wunder
+ kammer/299.html#a_849
+CATEGORIES:Ballett
 END:VEVENT
 BEGIN:VEVENT
 UID:so-153693@opera-kalender
