@@ -4926,7 +4926,7 @@
    "uid": "sbb-896",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -4975,7 +4975,7 @@
    "uid": "sbb-897",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -5184,7 +5184,7 @@
    "uid": "sbb-898",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -5330,7 +5330,7 @@
    "uid": "sbb-899",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -5524,7 +5524,7 @@
    "uid": "sbb-900",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -5589,7 +5589,7 @@
    "uid": "sbb-901",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -5622,7 +5622,7 @@
    "uid": "sbb-902",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -7447,7 +7447,7 @@
    "uid": "sbb-903",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -7690,7 +7690,7 @@
    "uid": "sbb-904",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -7803,7 +7803,7 @@
    "uid": "sbb-905",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -7836,7 +7836,7 @@
    "uid": "sbb-906",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -7933,7 +7933,7 @@
    "uid": "sbb-907",
    "company": "Staatsballett Berlin",
    "kind": "ballett",
-   "title": "William Forsythe II",
+   "title": "WilliamForsythe II",
    "creator": "William Forsythe",
    "venue": {
     "house": "Deutsche Oper Berlin",
@@ -8276,11 +8276,9 @@
   "nixon in china|Deutsche Oper Berlin",
   "norma|Staatsoper Unter den Linden",
   "nurejew|Staatsballett Berlin",
-  "orfeo ed euridice|Staatsoper Unter den Linden",
   "orpheus in der unterwelt|Komische Oper Berlin",
   "otello|Deutsche Oper Berlin",
   "pferd frisst hut|Komische Oper Berlin",
-  "pique dame|Deutsche Oper Berlin",
   "porgy and bess|Komische Oper Berlin",
   "rigoletto|Deutsche Oper Berlin",
   "rigoletto|Staatsoper Unter den Linden",
@@ -8294,6 +8292,6 @@
   "tristan und isolde|Staatsoper Unter den Linden",
   "turandot|Deutsche Oper Berlin",
   "war requiem|Deutsche Oper Berlin",
-  "william forsythe ii|Staatsballett Berlin"
+  "williamforsythe ii|Staatsballett Berlin"
  ]
 }
