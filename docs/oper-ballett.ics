@@ -1107,6 +1107,20 @@ URL:https://deutscheoperberlin.de/de_DE/production/der-fliegende-hollaender
 CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
+UID:dob-17916130@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261116T193000
+DTEND;TZID=Europe/Berlin:20261116T223000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Deutsche Oper Berlin\, Bismarckstraße 35\, 10627 Berlin
+DESCRIPTION:Deutsche Oper Berlin (Oper)\nInfos und Karten: https://deutsche
+ operberlin.de/de_DE/production/die-zauberfloete.1385471?event_date=1791613
+ 0
+URL:https://deutscheoperberlin.de/de_DE/production/die-zauberfloete.1385471
+ ?event_date=17916130
+CATEGORIES:Oper
+END:VEVENT
+BEGIN:VEVENT
 UID:dob-17917084@opera-kalender
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Berlin:20261117T193000
