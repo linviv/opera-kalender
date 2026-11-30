@@ -6410,38 +6410,6 @@
    "premiere": true
   },
   {
-   "uid": "dob-17940583",
-   "company": "Deutsche Oper Berlin",
-   "kind": "oper",
-   "title": "Hamed & Sherifa",
-   "creator": "Zad Moultaka",
-   "venue": {
-    "house": "Deutsche Oper Berlin (Tischlerei)",
-    "owner": "Deutsche Oper Berlin",
-    "street": "Bismarckstraße 35, 10627 Berlin"
-   },
-   "start": "2027-05-10T10:30",
-   "end": "2027-05-10T11:30",
-   "url": "https://deutscheoperberlin.de/de_DE/production/hamed-sherifa.1388474?event_date=17940583",
-   "premiere": false
-  },
-  {
-   "uid": "dob-17940584",
-   "company": "Deutsche Oper Berlin",
-   "kind": "oper",
-   "title": "Hamed & Sherifa",
-   "creator": "Zad Moultaka",
-   "venue": {
-    "house": "Deutsche Oper Berlin (Tischlerei)",
-    "owner": "Deutsche Oper Berlin",
-    "street": "Bismarckstraße 35, 10627 Berlin"
-   },
-   "start": "2027-05-11T10:30",
-   "end": "2027-05-11T11:30",
-   "url": "https://deutscheoperberlin.de/de_DE/production/hamed-sherifa.1388474?event_date=17940584",
-   "premiere": false
-  },
-  {
    "uid": "dob-17919020",
    "company": "Deutsche Oper Berlin",
    "kind": "oper",
@@ -6471,22 +6439,6 @@
    "start": "2027-05-11T19:00",
    "end": null,
    "url": "https://www.komische-oper-berlin.de/spielplan/kalender/2027-05/porgy-and-bess/1414/",
-   "premiere": false
-  },
-  {
-   "uid": "dob-17940585",
-   "company": "Deutsche Oper Berlin",
-   "kind": "oper",
-   "title": "Hamed & Sherifa",
-   "creator": "Zad Moultaka",
-   "venue": {
-    "house": "Deutsche Oper Berlin (Tischlerei)",
-    "owner": "Deutsche Oper Berlin",
-    "street": "Bismarckstraße 35, 10627 Berlin"
-   },
-   "start": "2027-05-12T10:30",
-   "end": "2027-05-12T11:30",
-   "url": "https://deutscheoperberlin.de/de_DE/production/hamed-sherifa.1388474?event_date=17940585",
    "premiere": false
   },
   {
@@ -6521,22 +6473,6 @@
    "url": "https://www.staatsballett-berlin.de/spielplan/stueck-detail/stid/nurejew/301.html#a_913",
    "premiere": false,
    "timeText": "19.30 Uhr"
-  },
-  {
-   "uid": "dob-17940586",
-   "company": "Deutsche Oper Berlin",
-   "kind": "oper",
-   "title": "Hamed & Sherifa",
-   "creator": "Zad Moultaka",
-   "venue": {
-    "house": "Deutsche Oper Berlin (Tischlerei)",
-    "owner": "Deutsche Oper Berlin",
-    "street": "Bismarckstraße 35, 10627 Berlin"
-   },
-   "start": "2027-05-13T10:30",
-   "end": "2027-05-13T11:30",
-   "url": "https://deutscheoperberlin.de/de_DE/production/hamed-sherifa.1388474?event_date=17940586",
-   "premiere": false
   },
   {
    "uid": "kob-1416",
@@ -8234,7 +8170,6 @@
   "der goldene hahn|Komische Oper Berlin",
   "der liebhaber|Staatsballett Berlin",
   "der nussknacker|Staatsballett Berlin",
-  "dido aeneas|Staatsoper Unter den Linden",
   "die entfuhrung aus dem serail|Deutsche Oper Berlin",
   "die entfuhrung aus dem serail|Staatsoper Unter den Linden",
   "die zarenbraut|Staatsoper Unter den Linden",
@@ -8246,7 +8181,6 @@
   "echnaton akhnaten|Komische Oper Berlin",
   "fearful symmetries|Staatsballett Berlin",
   "good vibes only|Deutsche Oper Berlin",
-  "hamed sherifa|Deutsche Oper Berlin",
   "hansel und gretel|Deutsche Oper Berlin",
   "hansel und gretel|Komische Oper Berlin",
   "idomeneo|Staatsoper Unter den Linden",
@@ -8254,7 +8188,6 @@
   "jewgeni onegin|Komische Oper Berlin",
   "konigskinder|Staatsoper Unter den Linden",
   "krol roger|Komische Oper Berlin",
-  "l incoronazione di poppea|Staatsoper Unter den Linden",
   "la boheme|Deutsche Oper Berlin",
   "la boheme|Staatsoper Unter den Linden",
   "la forza del destino|Staatsoper Unter den Linden",

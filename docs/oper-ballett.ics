@@ -1241,6 +1241,20 @@ URL:https://www.staatsoper-berlin.de/de/veranstaltungen/l-incoronazione-di-
 CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
+UID:dob-17916131@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261124T193000
+DTEND;TZID=Europe/Berlin:20261124T223000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Deutsche Oper Berlin\, Bismarckstraße 35\, 10627 Berlin
+DESCRIPTION:Deutsche Oper Berlin (Oper)\nInfos und Karten: https://deutsche
+ operberlin.de/de_DE/production/die-zauberfloete.1385471?event_date=1791613
+ 1
+URL:https://deutscheoperberlin.de/de_DE/production/die-zauberfloete.1385471
+ ?event_date=17916131
+CATEGORIES:Oper
+END:VEVENT
+BEGIN:VEVENT
 UID:so-154654@opera-kalender
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Berlin:20261125T193000
@@ -1293,6 +1307,20 @@ URL:https://www.staatsoper-berlin.de/de/veranstaltungen/dido-aeneas.7528/
 CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
+UID:dob-17916132@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261128T190000
+DTEND;TZID=Europe/Berlin:20261128T220000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Deutsche Oper Berlin\, Bismarckstraße 35\, 10627 Berlin
+DESCRIPTION:Deutsche Oper Berlin (Oper)\nInfos und Karten: https://deutsche
+ operberlin.de/de_DE/production/die-zauberfloete.1385471?event_date=1791613
+ 2
+URL:https://deutscheoperberlin.de/de_DE/production/die-zauberfloete.1385471
+ ?event_date=17916132
+CATEGORIES:Oper
+END:VEVENT
+BEGIN:VEVENT
 UID:kob-1390@opera-kalender
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Berlin:20261128T193000
@@ -1332,6 +1360,19 @@ DESCRIPTION:Staatsballett Berlin (Ballett)\nInfos und Karten: https://www.s
 URL:https://www.staatsballett-berlin.de/spielplan/stueck-detail/stid/der-nu
  ssknacker/348.html#a_852
 CATEGORIES:Ballett
+END:VEVENT
+BEGIN:VEVENT
+UID:so-154001@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261129T180000
+DTEND;TZID=Europe/Berlin:20261129T210000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Staatsoper Unter den Linden\, Unter den Linden 7\, 10117 Berlin
+DESCRIPTION:Staatsoper Unter den Linden (Oper)\nInfos und Karten: https://w
+ ww.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/
+URL:https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15
+ /
+CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
 UID:sbb-853@opera-kalender
@@ -4984,34 +5025,6 @@ URL:https://www.komische-oper-berlin.de/spielplan/kalender/2027-05/porgy-an
 CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
-UID:dob-17940583@opera-kalender
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=Europe/Berlin:20270510T103000
-DTEND;TZID=Europe/Berlin:20270510T113000
-SUMMARY:Hamed & Sherifa – Zad Moultaka
-LOCATION:Deutsche Oper Berlin (Tischlerei)\, Bismarckstraße 35\, 10627 Ber
- lin
-DESCRIPTION:Deutsche Oper Berlin (Oper)\nInfos und Karten: https://deutsche
- operberlin.de/de_DE/production/hamed-sherifa.1388474?event_date=17940583
-URL:https://deutscheoperberlin.de/de_DE/production/hamed-sherifa.1388474?ev
- ent_date=17940583
-CATEGORIES:Oper
-END:VEVENT
-BEGIN:VEVENT
-UID:dob-17940584@opera-kalender
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=Europe/Berlin:20270511T103000
-DTEND;TZID=Europe/Berlin:20270511T113000
-SUMMARY:Hamed & Sherifa – Zad Moultaka
-LOCATION:Deutsche Oper Berlin (Tischlerei)\, Bismarckstraße 35\, 10627 Ber
- lin
-DESCRIPTION:Deutsche Oper Berlin (Oper)\nInfos und Karten: https://deutsche
- operberlin.de/de_DE/production/hamed-sherifa.1388474?event_date=17940584
-URL:https://deutscheoperberlin.de/de_DE/production/hamed-sherifa.1388474?ev
- ent_date=17940584
-CATEGORIES:Oper
-END:VEVENT
-BEGIN:VEVENT
 UID:dob-17919020@opera-kalender
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Berlin:20270511T190000
@@ -5036,20 +5049,6 @@ DESCRIPTION:Komische Oper Berlin (Oper)\nInfos und Karten: https://www.komi
  sche-oper-berlin.de/spielplan/kalender/2027-05/porgy-and-bess/1414/
 URL:https://www.komische-oper-berlin.de/spielplan/kalender/2027-05/porgy-an
  d-bess/1414/
-CATEGORIES:Oper
-END:VEVENT
-BEGIN:VEVENT
-UID:dob-17940585@opera-kalender
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=Europe/Berlin:20270512T103000
-DTEND;TZID=Europe/Berlin:20270512T113000
-SUMMARY:Hamed & Sherifa – Zad Moultaka
-LOCATION:Deutsche Oper Berlin (Tischlerei)\, Bismarckstraße 35\, 10627 Ber
- lin
-DESCRIPTION:Deutsche Oper Berlin (Oper)\nInfos und Karten: https://deutsche
- operberlin.de/de_DE/production/hamed-sherifa.1388474?event_date=17940585
-URL:https://deutscheoperberlin.de/de_DE/production/hamed-sherifa.1388474?ev
- ent_date=17940585
 CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
@@ -5079,20 +5078,6 @@ DESCRIPTION:Staatsballett Berlin (Ballett)\nInfos und Karten: https://www.s
 URL:https://www.staatsballett-berlin.de/spielplan/stueck-detail/stid/nureje
  w/301.html#a_913
 CATEGORIES:Ballett
-END:VEVENT
-BEGIN:VEVENT
-UID:dob-17940586@opera-kalender
-DTSTAMP:20260101T000000Z
-DTSTART;TZID=Europe/Berlin:20270513T103000
-DTEND;TZID=Europe/Berlin:20270513T113000
-SUMMARY:Hamed & Sherifa – Zad Moultaka
-LOCATION:Deutsche Oper Berlin (Tischlerei)\, Bismarckstraße 35\, 10627 Ber
- lin
-DESCRIPTION:Deutsche Oper Berlin (Oper)\nInfos und Karten: https://deutsche
- operberlin.de/de_DE/production/hamed-sherifa.1388474?event_date=17940586
-URL:https://deutscheoperberlin.de/de_DE/production/hamed-sherifa.1388474?ev
- ent_date=17940586
-CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
 UID:kob-1416@opera-kalender
