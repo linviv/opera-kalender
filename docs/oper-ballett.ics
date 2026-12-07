@@ -1390,6 +1390,19 @@ URL:https://www.staatsballett-berlin.de/spielplan/stueck-detail/stid/der-nu
 CATEGORIES:Ballett
 END:VEVENT
 BEGIN:VEVENT
+UID:so-154023@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261201T110000
+DTEND;TZID=Europe/Berlin:20261201T140000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Staatsoper Unter den Linden\, Unter den Linden 7\, 10117 Berlin
+DESCRIPTION:Staatsoper Unter den Linden (Oper)\nInfos und Karten: https://w
+ ww.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/
+URL:https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15
+ /
+CATEGORIES:Oper
+END:VEVENT
+BEGIN:VEVENT
 UID:so-153994@opera-kalender
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Berlin:20261202T193000
@@ -1413,6 +1426,19 @@ DESCRIPTION:Komische Oper Berlin (Oper)\nInfos und Karten: https://www.komi
  sche-oper-berlin.de/spielplan/kalender/2026-12/madama-butterfly/1391/
 URL:https://www.komische-oper-berlin.de/spielplan/kalender/2026-12/madama-b
  utterfly/1391/
+CATEGORIES:Oper
+END:VEVENT
+BEGIN:VEVENT
+UID:so-154024@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261203T190000
+DTEND;TZID=Europe/Berlin:20261203T220000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Staatsoper Unter den Linden\, Unter den Linden 7\, 10117 Berlin
+DESCRIPTION:Staatsoper Unter den Linden (Oper)\nInfos und Karten: https://w
+ ww.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/
+URL:https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15
+ /
 CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
@@ -1472,6 +1498,19 @@ URL:https://www.staatsoper-berlin.de/de/veranstaltungen/la-boheme.24/
 CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
+UID:so-154025@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261205T190000
+DTEND;TZID=Europe/Berlin:20261205T220000
+SUMMARY:Die Zauberflöte – Wolfgang Amadeus Mozart
+LOCATION:Staatsoper Unter den Linden\, Unter den Linden 7\, 10117 Berlin
+DESCRIPTION:Staatsoper Unter den Linden (Oper)\nInfos und Karten: https://w
+ ww.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15/
+URL:https://www.staatsoper-berlin.de/de/veranstaltungen/die-zauberfloete.15
+ /
+CATEGORIES:Oper
+END:VEVENT
+BEGIN:VEVENT
 UID:dob-17903223@opera-kalender
 DTSTAMP:20260101T000000Z
 DTSTART;TZID=Europe/Berlin:20261205T193000
@@ -1513,6 +1552,20 @@ DESCRIPTION:Staatsballett Berlin (Ballett)\nInfos und Karten: https://www.s
 URL:https://www.staatsballett-berlin.de/spielplan/stueck-detail/stid/der-nu
  ssknacker/348.html#a_855
 CATEGORIES:Ballett
+END:VEVENT
+BEGIN:VEVENT
+UID:kob-1236@opera-kalender
+DTSTAMP:20260101T000000Z
+DTSTART;TZID=Europe/Berlin:20261206T160000
+DTEND;TZID=Europe/Berlin:20261206T190000
+SUMMARY:Hänsel und Gretel – Engelbert Humperdinck
+LOCATION:Komische Oper Berlin @ Schillertheater\, Bismarckstraße 110\, 106
+ 25 Berlin
+DESCRIPTION:Komische Oper Berlin (Oper)\nInfos und Karten: https://www.komi
+ sche-oper-berlin.de/spielplan/kalender/2026-12/haensel-und-gretel/1236/
+URL:https://www.komische-oper-berlin.de/spielplan/kalender/2026-12/haensel-
+ und-gretel/1236/
+CATEGORIES:Oper
 END:VEVENT
 BEGIN:VEVENT
 UID:so-154367@opera-kalender
@@ -6393,8 +6446,8 @@ SUMMARY:Sweeney Todd – Stephen Sondheim
 LOCATION:Komische Oper Berlin @ Schillertheater\, Bismarckstraße 110\, 106
  25 Berlin
 DESCRIPTION:Komische Oper Berlin (Oper)\nInfos und Karten: https://www.komi
- sche-oper-berlin.de/spielplan/kalender/2027-12/sweeney-todd/1346/
-URL:https://www.komische-oper-berlin.de/spielplan/kalender/2027-12/sweeney-
+ sche-oper-berlin.de/spielplan/kalender/2028-01/sweeney-todd/1346/
+URL:https://www.komische-oper-berlin.de/spielplan/kalender/2028-01/sweeney-
  todd/1346/
 CATEGORIES:Oper
 END:VEVENT

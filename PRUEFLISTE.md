@@ -13,7 +13,7 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Carmen – Georges Bizet | 3 | 04.03.27 bis 12.03.27 | im Kalender | `Carmen @ Deutsche Oper` |
 | Così fan tutte – Wolfgang Amadeus Mozart | 6 | 28.02.27 bis 15.03.27 | im Kalender | `Così fan tutte @ Deutsche Oper` |
 | Der fliegende Holländer – Richard Wagner | 2 | 13.02.27 bis 20.02.27 | im Kalender | `Der fliegende Holländer @ Deutsche Oper` |
-| Die Entführung aus dem Serail – Wolfgang Amadeus Mozart | 4 | 03.12.26 bis 18.12.26 | im Kalender | `Die Entführung aus dem Serail @ Deutsche Oper` |
+| Die Entführung aus dem Serail – Wolfgang Amadeus Mozart | 2 | 09.12.26 bis 18.12.26 | im Kalender | `Die Entführung aus dem Serail @ Deutsche Oper` |
 | Die Zauberflöte – Wolfgang Amadeus Mozart | 3 | 22.12.26 bis 15.01.27 | ausgeblendet (gesehen) | `Die Zauberflöte @ Deutsche Oper` |
 | Don Carlo – Giuseppe Verdi | 5 | 29.05.27 bis 17.06.27 | im Kalender | `Don Carlo @ Deutsche Oper` |
 | Don Giovanni – Wolfgang Amadeus Mozart | 4 | 14.03.27 bis 28.03.27 | im Kalender | `Don Giovanni @ Deutsche Oper` |
@@ -45,11 +45,11 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Der goldene Hahn – Nikolai Rimski-Korsakow | 6 | 27.03.27 bis 01.05.27 | im Kalender | `Der goldene Hahn @ Komische Oper` |
 | Die Zauberflöte – Wolfgang Amadeus Mozart | 6 | 17.06.27 bis 03.07.27 | im Kalender | `Die Zauberflöte @ Komische Oper` |
 | Echnaton (Akhnaten) – Philip Glass | 10 | 09.01.27 bis 20.02.27 | im Kalender | `Echnaton (Akhnaten) @ Komische Oper` |
-| Hänsel und Gretel – Engelbert Humperdinck | 7 | 06.12.26 bis 23.01.27 | ausgeblendet (gesehen) | `Hänsel und Gretel @ Komische Oper` |
+| Hänsel und Gretel – Engelbert Humperdinck | 6 | 15.12.26 bis 23.01.27 | ausgeblendet (gesehen) | `Hänsel und Gretel @ Komische Oper` |
 | Jewgeni Onegin – Pjotr Tschaikowski | 4 | 12.12.26 bis 25.12.26 | im Kalender | `Jewgeni Onegin @ Komische Oper` |
 | Król Roger – Karol Szymanowski | 7 | 30.01.27 bis 29.03.27 | im Kalender | `Król Roger @ Komische Oper` |
-| Madama Butterfly – Giacomo Puccini | 7 | 03.12.26 bis 15.01.27 | im Kalender | `Madama Butterfly @ Komische Oper` |
-| Orpheus in der Unterwelt – Jacques Offenbach | 5 | 04.12.26 bis 31.12.26 | im Kalender | `Orpheus in der Unterwelt @ Komische Oper` |
+| Madama Butterfly – Giacomo Puccini | 5 | 10.12.26 bis 15.01.27 | im Kalender | `Madama Butterfly @ Komische Oper` |
+| Orpheus in der Unterwelt – Jacques Offenbach | 4 | 11.12.26 bis 31.12.26 | im Kalender | `Orpheus in der Unterwelt @ Komische Oper` |
 | Pferd frisst Hut – Herbert Grönemeyer | 7 | 27.02.27 bis 19.03.27 | im Kalender | `Pferd frisst Hut @ Komische Oper` |
 | Porgy and Bess – George Gershwin | 21 | 09.05.27 bis 05.06.27 | im Kalender | `Porgy and Bess @ Komische Oper` |
 | Semele – Georg Friedrich Händel | 7 | 20.03.27 bis 30.04.27 | im Kalender | `Semele @ Komische Oper` |
@@ -61,7 +61,7 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 |---|---|---|---|---|
 | 2 Chapters Love – Jiří Kylián & Sharon Eyal | 14 | 11.12.26 bis 23.05.27 | im Kalender | `2 Chapters Love @ Staatsballett` |
 | Der Liebhaber – Marco Goecke | 6 | 05.06.27 bis 02.07.27 | im Kalender | `Der Liebhaber @ Staatsballett` |
-| Der Nussknacker – Christian Spuck | 14 | 04.12.26 bis 25.01.27 | im Kalender | `Der Nussknacker @ Staatsballett` |
+| Der Nussknacker – Christian Spuck | 11 | 12.12.26 bis 25.01.27 | im Kalender | `Der Nussknacker @ Staatsballett` |
 | Fearful Symmetries – George Balanchine & Christian Spuck | 11 | 12.02.27 bis 15.04.27 | im Kalender | `Fearful Symmetries @ Staatsballett` |
 | Nurejew – Yuri Possokhov & Kirill Serebrennikov | 8 | 23.04.27 bis 17.05.27 | im Kalender | `Nurejew @ Staatsballett` |
 | WilliamForsythe II – William Forsythe | 12 | 19.03.27 bis 27.06.27 | im Kalender | `WilliamForsythe II @ Staatsballett` |
@@ -73,10 +73,10 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Ariadne auf Naxos – Richard Strauss | 4 | 08.04.27 bis 25.04.27 | im Kalender | `Ariadne auf Naxos @ Staatsoper` |
 | Die Entführung aus dem Serail – Wolfgang Amadeus Mozart | 5 | 31.01.27 bis 17.02.27 | im Kalender | `Die Entführung aus dem Serail @ Staatsoper` |
 | Die Zarenbraut – Nikolai Rimski-Korsakow | 4 | 12.06.27 bis 20.06.27 | im Kalender | `Die Zarenbraut @ Staatsoper` |
-| Die Zauberflöte – Wolfgang Amadeus Mozart | 12 | 01.12.26 bis 29.05.27 | ausgeblendet (gesehen) | `Die Zauberflöte @ Staatsoper` |
+| Die Zauberflöte – Wolfgang Amadeus Mozart | 9 | 15.12.26 bis 29.05.27 | ausgeblendet (gesehen) | `Die Zauberflöte @ Staatsoper` |
 | Idomeneo – Wolfgang Amadeus Mozart | 4 | 17.06.27 bis 04.07.27 | im Kalender | `Idomeneo @ Staatsoper` |
 | Königskinder – Engelbert Humperdinck | 5 | 01.05.27 bis 20.05.27 | im Kalender | `Königskinder @ Staatsoper` |
-| La Bohème – Giacomo Puccini | 10 | 04.12.26 bis 02.01.27 | im Kalender | `La Bohème @ Staatsoper` |
+| La Bohème – Giacomo Puccini | 8 | 10.12.26 bis 02.01.27 | im Kalender | `La Bohème @ Staatsoper` |
 | La forza del destino – Giuseppe Verdi | 5 | 22.05.27 bis 06.06.27 | im Kalender | `La forza del destino @ Staatsoper` |
 | La traviata – Giuseppe Verdi | 11 | 07.01.27 bis 13.03.27 | im Kalender | `La traviata @ Staatsoper` |
 | La Vestale – Gaspare Spontini | 3 | 30.04.27 bis 08.05.27 | im Kalender | `La Vestale @ Staatsoper` |
@@ -88,7 +88,7 @@ Diese Liste wird bei jedem Update neu erzeugt. Pro Produktion eine Zeile.
 | Rigoletto – Giuseppe Verdi | 3 | 24.04.27 bis 02.05.27 | im Kalender | `Rigoletto @ Staatsoper` |
 | Salome – Richard Strauss | 6 | 10.01.27 bis 29.01.27 | im Kalender | `Salome @ Staatsoper` |
 | Tannhäuser – Richard Wagner | 3 | 20.03.27 bis 26.03.27 | im Kalender | `Tannhäuser @ Staatsoper` |
-| Tosca – Giacomo Puccini | 7 | 02.12.26 bis 05.02.27 | im Kalender | `Tosca @ Staatsoper` |
+| Tosca – Giacomo Puccini | 6 | 08.01.27 bis 05.02.27 | im Kalender | `Tosca @ Staatsoper` |
 | Tristan und Isolde – Richard Wagner | 3 | 20.02.27 bis 28.02.27 | im Kalender | `Tristan und Isolde @ Staatsoper` |
 
-Stand: 2026-11-30 16:26 Uhr (Berliner Zeit)
+Stand: 2026-12-07 16:20 Uhr (Berliner Zeit)
