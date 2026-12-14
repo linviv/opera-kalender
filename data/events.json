@@ -1664,7 +1664,7 @@
    "company": "Deutsche Oper Berlin",
    "kind": "oper",
    "title": "Die Entführung aus dem Serail",
-   "creator": "Wolfgang Amadeus Mozart",
+   "creator": "Wolfgang Amadeus Mozart (ab 16 Jahren)",
    "venue": {
     "house": "Deutsche Oper Berlin",
     "owner": "Deutsche Oper Berlin",
@@ -1745,7 +1745,7 @@
    "company": "Deutsche Oper Berlin",
    "kind": "oper",
    "title": "Die Entführung aus dem Serail",
-   "creator": "Wolfgang Amadeus Mozart",
+   "creator": "Wolfgang Amadeus Mozart (ab 16 Jahren)",
    "venue": {
     "house": "Deutsche Oper Berlin",
     "owner": "Deutsche Oper Berlin",
@@ -1843,7 +1843,7 @@
    "company": "Deutsche Oper Berlin",
    "kind": "oper",
    "title": "Die Entführung aus dem Serail",
-   "creator": "Wolfgang Amadeus Mozart",
+   "creator": "Wolfgang Amadeus Mozart (ab 16 Jahren)",
    "venue": {
     "house": "Deutsche Oper Berlin",
     "owner": "Deutsche Oper Berlin",
@@ -2047,7 +2047,7 @@
    },
    "start": "2026-12-14T19:30",
    "end": "2026-12-14T22:10",
-   "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/nabucco.15505/",
+   "url": "https://www.staatsoper-berlin.de/de/veranstaltungen/nabucco.15505/?spielzeit=2026-2027",
    "premiere": false
   },
   {
@@ -2167,7 +2167,7 @@
    "company": "Deutsche Oper Berlin",
    "kind": "oper",
    "title": "Die Entführung aus dem Serail",
-   "creator": "Wolfgang Amadeus Mozart",
+   "creator": "Wolfgang Amadeus Mozart (ab 16 Jahren)",
    "venue": {
     "house": "Deutsche Oper Berlin",
     "owner": "Deutsche Oper Berlin",
